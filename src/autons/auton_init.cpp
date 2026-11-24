@@ -19,7 +19,7 @@ nullptr,
 &imu
 );
 // lateral PID
-double angular_kP = 0;
+double angular_kP = .5;
 double angular_kI = 0;
 double angular_kD = 0;
 lemlib::ControllerSettings lateral_controller(

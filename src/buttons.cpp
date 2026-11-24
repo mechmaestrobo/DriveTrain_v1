@@ -36,7 +36,10 @@ void receiveButtons(){
 	}
 
 	if(controller.get_digital_new_press(pros::E_CONTROLLER_DIGITAL_R1)){
-		testtune();
+		testRight();
+	}
+	if(controller.get_digital_new_press(pros::E_CONTROLLER_DIGITAL_R2)){
+		testStraight();
 	}
 	if (controller.get_digital_new_press(pros::E_CONTROLLER_DIGITAL_A)){
 		claw.use_claw();

@@ -31,6 +31,7 @@ void initialize(){
 	//dr4b_lift.initialize();
 	controller.rumble("-");
 	//dr4b_lift.set_target(-80.0);
+	auton_initialize();
 	pros::delay(50);
 }
 

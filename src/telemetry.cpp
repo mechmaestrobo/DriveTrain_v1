@@ -43,7 +43,7 @@ void performReading(){
     double totalMotors = static_cast<double>(leftSpeeds.size() + rightSpeeds.size());
     double avg_speed = (leftSum + rightSum) / totalMotors;
     lemlib::Pose currentPose = chassis.getPose();
-    controller.print(1, 0, "X:%.2fY:%.1fθ:%.1f", currentPose.x, currentPose.y, currentPose.theta);
+    controller.print(1, 0, "X:%.2fY:%.1fA:%.1f", currentPose.x, currentPose.y, currentPose.theta);
     //controller.print(1, 0, "S %.0f ", avg_speed);
     
     pros::Task::delay(50);

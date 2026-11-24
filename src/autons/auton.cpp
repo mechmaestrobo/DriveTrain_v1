@@ -14,18 +14,11 @@ void runAuton(){
     chassis.setPose(0, 0, 0);
     
 }
-void testtune(){
-    if(tmpflag == false){
-        chassis.turnToHeading(90, 10000);
-    }
-    else if(tmpflag == true){
-        chassis.turnToHeading(0, 10000);
-    }
-    tmpflag=!tmpflag;
-    /*if(tmpflag == false){
-        chassis.movetoPose(0,24,0, 10000);
-    }
-    else if(tmpflag == true){
-        chassis.turnToHeading(0,0,0, 10000);
-    }*/
+void teststraight(){
+    chassis.turntoHeading(0, 10000);
+}
+void testright(){
+    chassis.turnToHeading(90, 10000);
+
+  
 }
