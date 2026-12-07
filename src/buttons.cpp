@@ -1,9 +1,9 @@
 
 #include "buttons.hpp"
-#include "dr4b_arm.hpp"
+#include "subsystems_header/dr4b_arm.hpp"
 #include "devices.hpp"
 #include "drive.hpp"
-#include "intake.hpp"
+#include "subsystems_header/intake.hpp"
 #include "autons_header/auton.hpp"
 #include "autons_header/auton_init.hpp"
 #include <algorithm>

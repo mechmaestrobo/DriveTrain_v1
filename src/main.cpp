@@ -8,11 +8,11 @@
 #include "config.hpp"
 #include "telemetry.hpp"
 #include "pros/misc.hpp"
-#include "dr4b_arm.hpp"
-#include "intake.hpp"
+#include "subsystems_header/dr4b_arm.hpp"
+#include "subsystems_header/intake.hpp"
 #include <algorithm>
 #include "buttons.hpp"
-#include "cascade.hpp"
+#include "subsystems_header/cascade.hpp"
 
 void telemetry_worker(void* param){
 	while (true){

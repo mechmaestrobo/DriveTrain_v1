@@ -4,7 +4,7 @@
 #include "devices.hpp"
 #include "telemetry.hpp"
 #include "config.hpp"
-#include "dr4b_arm.hpp"
+#include "subsystems_header/dr4b_arm.hpp"
 #include "lemlib/api.hpp"
 #include "autons_header/auton.hpp"
 #include "autons_header/auton_init.hpp"

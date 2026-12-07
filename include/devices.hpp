@@ -1,10 +1,10 @@
 #pragma once
 #include "main.h"
 #include "pros/misc.h"
-#include "dr4b_arm.hpp"
-#include "intake.hpp"
-#include "claw.hpp"
-#include "cascade.hpp"
+#include "subsystems_header/dr4b_arm.hpp"
+#include "subsystems_header/intake.hpp"
+#include "subsystems_header/claw.hpp"
+#include "subsystems_header/cascade.hpp"
 extern pros::MotorGroup leftMotors;
 extern pros::MotorGroup rightMotors;
 extern pros::MotorGroup dr4b;

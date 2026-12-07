@@ -1,12 +1,12 @@
 //These are where all of the motors, ports, and subsytems are defined(basically the electronics)
 #include "main.h"
 #include "devices.hpp"
-#include "dr4b_arm.hpp"
-#include "intake.hpp"
+#include "subsystems_header/dr4b_arm.hpp"
+#include "subsystems_header/intake.hpp"
 #include "pros/misc.h"
 #include "config.hpp"
-#include "claw.hpp"
-#include "cascade.hpp"
+#include "subsystems_header/claw.hpp"
+#include "subsystems_header/cascade.hpp"
 pros::Controller controller(pros::E_CONTROLLER_MASTER);
 pros::MotorGroup rightMotors({11, 13, 15});
 pros::MotorGroup leftMotors({-12, -14, -16});
