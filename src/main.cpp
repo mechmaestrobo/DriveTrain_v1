@@ -12,7 +12,7 @@
 #include "intake.hpp"
 #include <algorithm>
 #include "buttons.hpp"
-
+#include "cascade.hpp"
 
 void telemetry_worker(void* param){
 	while (true){
@@ -32,6 +32,7 @@ void initialize(){
 	controller.rumble("-");
 	//dr4b_lift.set_target(-80.0);
 	auton_initialize();
+	cascade.initialize();
 	pros::delay(50);
 }
 
@@ -49,6 +50,7 @@ void opcontrol() {
 		receiveButtons();
 		runDriveTrain();
 		//dr4b_lift.run_tick();
+		cascade.run_tick();
 		pros::delay(delay_ms);
 	}
 }

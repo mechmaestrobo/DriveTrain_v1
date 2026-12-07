@@ -4,6 +4,7 @@
 #include "dr4b_arm.hpp"
 #include "intake.hpp"
 #include "claw.hpp"
+#include "cascade.hpp"
 extern pros::MotorGroup leftMotors;
 extern pros::MotorGroup rightMotors;
 extern pros::MotorGroup dr4b;
@@ -15,6 +16,8 @@ extern pros::Imu imu;
 extern pros::Rotation vertical; //forward backward encoder
 extern pros::Rotation strafe; // left right encoder
 //extern DR4B_ARM dr4b_lift;
+extern pros::MotorGroup cascade_motors;
+extern Cascade cascade;
 extern Intake intake;
 extern pros::Motor intakeMotor;
 extern Claw claw;

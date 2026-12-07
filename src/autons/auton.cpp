@@ -8,17 +8,10 @@
 #include <cmath>
 #include <algorithm>
 #include "lemlib/api.hpp"
-
+#include "autons_header/auton_init.hpp"
+#include "autons_header/auton_routine1.hpp"
 bool tmpflag = false;
 void runAuton(){
     chassis.setPose(0, 0, 0);
-    
-}
-void teststraight(){
-    chassis.turntoHeading(0, 10000);
-}
-void testright(){
-    chassis.turnToHeading(90, 10000);
-
-  
+    auton_routine1();
 }

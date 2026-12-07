@@ -7,6 +7,7 @@
 #include <cmath>
 #include <algorithm>
 #include "lemlib/api.hpp"
+
 //will be added later
 lemlib::Drivetrain drivetrain(&leftMotors, &rightMotors, TRACK_WIDTH, lemlib::Omniwheel::NEW_325, 333, HORIZONTAL_DRIFT);
 lemlib::TrackingWheel vertical_tracking_wheel(&vertical, WHEEL_DIAMETER, vertical_wheel_location);
@@ -19,13 +20,11 @@ nullptr,
 &imu
 );
 // lateral PID
-double angular_kP = .5;
-double angular_kI = 0;
-double angular_kD = 0;
+
 lemlib::ControllerSettings lateral_controller(
-    0, //kP
+    10, //kP
     0, //kI
-    0, // kD
+    5, // kD
     3, // anti windup
     1, // small error range, in "
     100, // small error range timeout, in ms
@@ -36,9 +35,9 @@ lemlib::ControllerSettings lateral_controller(
 
 // angular PID
 lemlib::ControllerSettings angular_controller(
-    angular_kP, // proportional gain (kP)
-    angular_kI, // integral gain (kI)
-    angular_kD, // derivative gain (kD)
+    2.5, // proportional gain (kP)
+    0, // integral gain (kI)
+    14, // derivative gain (kD)
     3, // anti windup
     1, // small error range, in degrees
     100, // small error range timeout, in milliseconds

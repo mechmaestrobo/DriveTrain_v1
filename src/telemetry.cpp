@@ -49,6 +49,6 @@ void performReading(){
     pros::Task::delay(50);
     
     //controller.print(2, 0, "Battery: %.0f%%", pros::battery::get_capacity());
-    controller.print(2, 0, "P:%.2f I:%.1f D:%.1f", angular_kP, angular_kI, angular_kD);
+    controller.print(2, 0, "");
     pros::Task::delay(50);
 }

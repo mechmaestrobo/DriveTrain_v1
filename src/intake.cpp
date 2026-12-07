@@ -4,7 +4,7 @@
 #include "devices.hpp"
 #include "config.hpp"
 Intake::Intake(){
-        int velocity = 0;
+    int velocity = 0;
 }
 void Intake::initialize(){
     

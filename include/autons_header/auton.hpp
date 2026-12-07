@@ -3,5 +3,3 @@
 
 void runAuton(void);
 
-void testStraight();
-void testRight();
