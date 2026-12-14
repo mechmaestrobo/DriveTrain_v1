@@ -8,8 +8,8 @@
 #include "subsystems_header/claw.hpp"
 #include "subsystems_header/cascade.hpp"
 pros::Controller controller(pros::E_CONTROLLER_MASTER);
-pros::MotorGroup rightMotors({11, 13, 15});
-pros::MotorGroup leftMotors({-12, -14, -16});
+pros::MotorGroup leftMotors({-11, -13, -15});
+pros::MotorGroup rightMotors({12, 14, 16});
 //pros::MotorGroup dr4b({18,-19});
 pros::MotorGroup cascade_motors({18, -19});
 //pros::adi::DigitalIn dr4b_bumper('A');

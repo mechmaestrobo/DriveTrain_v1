@@ -29,10 +29,11 @@ void initialize(){
 	initializeDrivetrain();
 	controller.clear();
 	//dr4b_lift.initialize();
-	controller.rumble("-");
-	//dr4b_lift.set_target(-80.0);
 	auton_initialize();
 	cascade.initialize();
+	controller.rumble("-");
+	//dr4b_lift.set_target(-80.0);
+	
 	pros::delay(50);
 }
 

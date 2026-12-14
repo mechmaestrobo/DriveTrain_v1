@@ -47,10 +47,6 @@ lemlib::ControllerSettings angular_controller(
 );
 lemlib::Chassis chassis(drivetrain, lateral_controller, angular_controller, sensors);
 void auton_initialize(){
-    imu.reset();
-    vertical.reset_position();
-    strafe.reset_position();
-    chassis.resetLocalPosition();
     chassis.calibrate();
 
 }
