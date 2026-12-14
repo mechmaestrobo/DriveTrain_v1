@@ -13,7 +13,7 @@ pros::MotorGroup rightMotors({12, 14, 16});
 //pros::MotorGroup dr4b({18,-19});
 pros::MotorGroup cascade_motors({18, -19});
 //pros::adi::DigitalIn dr4b_bumper('A');
-pros::adi::Pneumatics claw_piston('A', false);
+pros::Motor clawMotor{10};
 pros::Motor wristMotor{20};
 pros::Imu imu(17);
 pros::Rotation vertical(-1); //forward backward encoder

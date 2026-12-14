@@ -10,7 +10,7 @@ extern pros::MotorGroup rightMotors;
 extern pros::MotorGroup dr4b;
 extern pros::Controller controller;
 extern pros::adi::DigitalIn dr4b_bumper;
-extern pros::adi::Pneumatics claw_piston;
+extern pros::Motor clawMotor;
 extern pros::Motor wristMotor;
 extern pros::Imu imu;
 extern pros::Rotation vertical; //forward backward encoder

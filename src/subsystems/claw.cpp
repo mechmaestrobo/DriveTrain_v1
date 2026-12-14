@@ -12,7 +12,12 @@ Claw::Claw(){
 }
 void Claw::use_claw(){
     claw_position = !claw_position;
-    claw_piston.set_value(claw_position);
+    if(claw_position == true){
+        clawMotor.move_absolute(100, 100);
+    }
+    else{
+        clawMotor.move_absolute(0, 100);
+    }
 }
 void Claw::use_wrist(){
     wrist_position = !wrist_position;
